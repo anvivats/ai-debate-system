@@ -1,0 +1,7 @@
+langchain-groq
+langchain-core
+google-generativeai
+pydantic
+python-dotenv
+fastapi
+uvicorn[standard]
